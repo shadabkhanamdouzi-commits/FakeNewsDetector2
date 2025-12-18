@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Fake News Detector</title>
-  <style>
+  <style> 
     body {
       margin: 0;
       font-family: Arial, sans-serif;
